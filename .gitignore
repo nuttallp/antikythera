@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+__pycache__/
+*.log
+cad/out/scene.*
+cad/out/step/
+cinematic/video.mp4
+cinematic/score.wav
+.DS_Store
+cinematic/antikythera_master.mp4
+cinematic/video_social.mp4
+cinematic/score_social.wav
+_site/

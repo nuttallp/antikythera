@@ -1,0 +1,9 @@
+numpy==2.5.5
+scipy==1.18.1
+shapely==2.2.0
+manifold3d==4.0.0
+trimesh==5.2.5
+lxml==6.2.1
+networkx==3.7
+cadquery==2.8.0
+mapbox_earcut==2.1.0

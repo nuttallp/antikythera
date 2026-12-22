@@ -1,0 +1,6 @@
+// Test harness: window.shot({...}) renders one still.
+import * as THREE from 'three';
+import { Model } from './model.js'; import { Studio } from './studio.js'; import { G } from './materials.js';
+window.THREE = THREE; window.G = G;
+window.init = (w, h, n) => { const c = document.querySelector('canvas'); c.width = w; c.height = h; const s = window.S = new Studio(c, { width: w, height: h, samples: n }); const t0 = performance.now(); const m = window.Mo = new Model(); s.scene.add(m.root); let tris = 0; m.root.traverse(o => { if (o.isMesh) tris += o.geometry.attributes.position.count / 3; }); return { ms: performance.now() - t0, parts: m.parts.length, tris }; };
+window.shot = async o => { const s = window.S, m = window.Mo; if (o.hide) m.sections(Object.fromEntries(o.hide.map(k => [k, 0]))); else m.sections({}); s.look(o.pos, o.at, o.fov || 30, { aperture: o.ap ?? 2, focus: o.focus }); if (o.radius) s.radius = o.radius; s.target.set(...(o.target || o.at)); s.rig(o.yaw || 0, o.rig); G.uFocusR.value = o.pool || 1e5; G.uFocus.value.set(...(o.focus || o.at)); Object.assign(s.grade, o.grade || {}); m.explode = o.explode || 0; s.table.visible = !o.notable; const t = performance.now(); s.render(u => m.pose((o.t || 0) + (o.dt || 0) * u, o.explode || 0)); const gl = s.r.getContext(); gl.finish(); return performance.now() - t; };

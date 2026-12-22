@@ -1,0 +1,2633 @@
+{
+ "parts": [
+  {
+   "name": "F01_main_plate",
+   "title": "Main Plate",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 4,
+   "group": "frame",
+   "note": "Everything hangs from this plate.",
+   "size": [
+    232.0,
+    228.0,
+    9.4
+   ],
+   "volume_cm3": 262.2,
+   "unsupported_mm2": 220.6,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "F02_bridge_spindle",
+   "title": "Bridge and fixed spindle",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 100,
+   "walls": 6,
+   "group": "frame",
+   "note": "Carries fixed gears 51 and 49; also the front bearing of axis e.",
+   "size": [
+    60.0,
+    108.0,
+    29.6
+   ],
+   "volume_cm3": 14.05,
+   "unsupported_mm2": 0.1,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "F03_front_column",
+   "title": "Front column",
+   "qty": 4,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 5,
+   "group": "frame",
+   "note": "",
+   "size": [
+    11.6,
+    11.6,
+    89.8
+   ],
+   "volume_cm3": 9.33,
+   "unsupported_mm2": 5.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "F04_rear_column",
+   "title": "Rear column",
+   "qty": 4,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 5,
+   "group": "frame",
+   "note": "",
+   "size": [
+    11.6,
+    11.6,
+    56.0
+   ],
+   "volume_cm3": 5.76,
+   "unsupported_mm2": 5.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "F09_glide_pad",
+   "title": "Glide pad under the rim of b1",
+   "qty": 4,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 4,
+   "group": "frame",
+   "note": "Glue into the four shallow pockets of the Main Plate. The original has brackets here.",
+   "size": [
+    8.0,
+    8.0,
+    1.1
+   ],
+   "volume_cm3": 0.06,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "F05_front_subplate_gear56",
+   "title": "Front sub-plate with fixed gear 56",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 4,
+   "group": "frame",
+   "note": "Fixed gear 56 drives the Sun, Mars, Jupiter and Saturn.",
+   "size": [
+    232.0,
+    228.0,
+    8.4
+   ],
+   "volume_cm3": 92.62,
+   "unsupported_mm2": 0.1,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "F06_back_plate_upper",
+   "title": "Back plate, Metonic half",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 4,
+   "group": "frame",
+   "note": "Print with the engraved face on the bed.",
+   "size": [
+    232.0,
+    219.9,
+    25.5
+   ],
+   "volume_cm3": 251.04,
+   "unsupported_mm2": 5401.5,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "F07_back_plate_lower",
+   "title": "Back plate, Saros half",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 4,
+   "group": "frame",
+   "note": "Print with the engraved face on the bed.",
+   "size": [
+    232.0,
+    219.9,
+    20.5
+   ],
+   "volume_cm3": 248.98,
+   "unsupported_mm2": 4685.2,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "F08_back_splice",
+   "title": "Back plate splice bar",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 100,
+   "walls": 4,
+   "group": "frame",
+   "note": "",
+   "size": [
+    200.0,
+    30.0,
+    3.6
+   ],
+   "volume_cm3": 21.4,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "A01_crown_gear_a1",
+   "title": "Input crown gear a1 (48)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "input",
+   "note": "Meshes at right angles with the rim of b1.",
+   "size": [
+    53.4,
+    53.4,
+    6.6
+   ],
+   "volume_cm3": 10.36,
+   "unsupported_mm2": 70.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "A02_crank_shaft",
+   "title": "Crank arbor",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 4,
+   "group": "input",
+   "note": "",
+   "size": [
+    33.2,
+    6.0,
+    6.0
+   ],
+   "volume_cm3": 1.15,
+   "unsupported_mm2": 12.1,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "A03_crank_bracket",
+   "title": "Crank bearing bracket",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 100,
+   "walls": 4,
+   "group": "input",
+   "note": "",
+   "size": [
+    47.5,
+    40.0,
+    29.0
+   ],
+   "volume_cm3": 17.19,
+   "unsupported_mm2": 22.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "A04_crank_handle",
+   "title": "Crank handle",
+   "qty": 1,
+   "material": "PETG",
+   "color": "wood",
+   "infill": 60,
+   "walls": 4,
+   "group": "input",
+   "note": "The hub is a slip clamp: tighten its M3 screw only until the crank turns the machine. If anything jams, the crank slips.",
+   "size": [
+    69.0,
+    19.0,
+    32.0
+   ],
+   "volume_cm3": 8.26,
+   "unsupported_mm2": 32.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "B01_b1_main_drive_wheel",
+   "title": "b1: main drive wheel (223)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 5,
+   "group": "sun",
+   "note": "One turn is one year. Prints at 225 mm across: use a brim.",
+   "size": [
+    225.0,
+    225.0,
+    14.6
+   ],
+   "volume_cm3": 103.08,
+   "unsupported_mm2": 493.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "B02_b2_wheel",
+   "title": "b2 (64) with drive tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "sun",
+   "note": "Tube passes through the Main Plate and keys into b1.",
+   "size": [
+    66.0,
+    66.0,
+    16.0
+   ],
+   "volume_cm3": 14.12,
+   "unsupported_mm2": 83.2,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "B03_long_pillar",
+   "title": "Long pillar (b1 to Circular Plate)",
+   "qty": 4,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 5,
+   "group": "sun",
+   "note": "",
+   "size": [
+    8.8,
+    8.8,
+    73.6
+   ],
+   "volume_cm3": 4.33,
+   "unsupported_mm2": 5.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "B04_short_pillar",
+   "title": "Short pillar (b1 to Strap)",
+   "qty": 4,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 5,
+   "group": "sun",
+   "note": "",
+   "size": [
+    8.0,
+    8.0,
+    36.0
+   ],
+   "volume_cm3": 1.67,
+   "unsupported_mm2": 5.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "B05_fixed_51_49",
+   "title": "Fixed gears 51 and 49",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 100,
+   "walls": 4,
+   "group": "sun",
+   "note": "Glue on the spindle hexagon. These never turn.",
+   "size": [
+    52.9,
+    53.0,
+    8.0
+   ],
+   "volume_cm3": 14.19,
+   "unsupported_mm2": 95.2,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C01_c1_c2",
+   "title": "c1 (38) + c2 (48)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "moon",
+   "note": "",
+   "size": [
+    50.0,
+    50.0,
+    9.0
+   ],
+   "volume_cm3": 12.32,
+   "unsupported_mm2": 125.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C02_d1_d2",
+   "title": "d1 (24) + d2 (127)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "moon",
+   "note": "",
+   "size": [
+    128.9,
+    129.0,
+    14.0
+   ],
+   "volume_cm3": 26.81,
+   "unsupported_mm2": 370.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C03_e2_tube",
+   "title": "e2 (32) with tube to e5",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "moon",
+   "note": "",
+   "size": [
+    33.9,
+    33.9,
+    19.0
+   ],
+   "volume_cm3": 3.78,
+   "unsupported_mm2": 42.6,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C04_e5",
+   "title": "e5 (50)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "moon",
+   "note": "",
+   "size": [
+    52.0,
+    51.9,
+    4.0
+   ],
+   "volume_cm3": 7.32,
+   "unsupported_mm2": 64.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C05_e3_e4_table",
+   "title": "e3 (223) + e4 (188): lunar apsides table",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 5,
+   "group": "saros",
+   "note": "Turns once in 8.88 years carrying k1 and k2.",
+   "size": [
+    225.0,
+    225.0,
+    9.0
+   ],
+   "volume_cm3": 176.13,
+   "unsupported_mm2": 510.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C06_k_eccentric",
+   "title": "Eccentric stud for k1/k2",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 4,
+   "group": "moon",
+   "note": "2.2 mm between the two axes makes the lunar anomaly.",
+   "size": [
+    11.0,
+    11.6,
+    8.2
+   ],
+   "volume_cm3": 0.52,
+   "unsupported_mm2": 2.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C07_k1",
+   "title": "k1 (50) with pin",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "moon",
+   "note": "",
+   "size": [
+    51.9,
+    52.0,
+    4.0
+   ],
+   "volume_cm3": 7.27,
+   "unsupported_mm2": 65.8,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C08_k2",
+   "title": "k2 (50) with slot",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "moon",
+   "note": "",
+   "size": [
+    54.2,
+    54.2,
+    4.0
+   ],
+   "volume_cm3": 8.07,
+   "unsupported_mm2": 131.1,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C09_e6",
+   "title": "e6 (50)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "moon",
+   "note": "",
+   "size": [
+    54.2,
+    54.2,
+    4.0
+   ],
+   "volume_cm3": 8.26,
+   "unsupported_mm2": 68.6,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C10_e1",
+   "title": "e1 (32)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "moon",
+   "note": "",
+   "size": [
+    34.0,
+    34.0,
+    4.0
+   ],
+   "volume_cm3": 2.97,
+   "unsupported_mm2": 41.5,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C11_b3",
+   "title": "b3 (32)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "moon",
+   "note": "",
+   "size": [
+    33.9,
+    33.9,
+    4.0
+   ],
+   "volume_cm3": 2.97,
+   "unsupported_mm2": 42.6,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C12_l1_l2",
+   "title": "l1 (38) + l2 (53)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "metonic",
+   "note": "",
+   "size": [
+    54.9,
+    55.0,
+    9.0
+   ],
+   "volume_cm3": 13.9,
+   "unsupported_mm2": 132.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C13_m1_m2_m3",
+   "title": "m1 (96) + m3 (27) + m2 (15)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "metonic",
+   "note": "",
+   "size": [
+    98.0,
+    98.0,
+    29.0
+   ],
+   "volume_cm3": 20.97,
+   "unsupported_mm2": 337.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C14_n1_n2_n3",
+   "title": "n3 (57) + n1 (53) + n2 (15)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "metonic",
+   "note": "",
+   "size": [
+    58.9,
+    59.0,
+    14.0
+   ],
+   "volume_cm3": 21.11,
+   "unsupported_mm2": 73.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C15_p1_p2",
+   "title": "p1 (60) + p2 (12)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "metonic",
+   "note": "",
+   "size": [
+    61.6,
+    61.6,
+    19.0
+   ],
+   "volume_cm3": 11.88,
+   "unsupported_mm2": 116.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C16_q1",
+   "title": "q1 (60)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "metonic",
+   "note": "",
+   "size": [
+    61.3,
+    61.3,
+    4.0
+   ],
+   "volume_cm3": 10.76,
+   "unsupported_mm2": 79.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C17_o1",
+   "title": "o1 (60)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "metonic",
+   "note": "",
+   "size": [
+    61.9,
+    61.9,
+    4.0
+   ],
+   "volume_cm3": 10.99,
+   "unsupported_mm2": 78.2,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C18_f1_f2",
+   "title": "f1 (53) + f2 (30)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "saros",
+   "note": "",
+   "size": [
+    54.9,
+    55.0,
+    24.0
+   ],
+   "volume_cm3": 14.52,
+   "unsupported_mm2": 194.4,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C19_g1_g2",
+   "title": "g1 (54) + g2 (20)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "saros",
+   "note": "",
+   "size": [
+    56.0,
+    55.9,
+    9.0
+   ],
+   "volume_cm3": 10.17,
+   "unsupported_mm2": 70.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C20_h1_h2",
+   "title": "h1 (60) + h2 (15)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "saros",
+   "note": "",
+   "size": [
+    62.0,
+    62.0,
+    9.0
+   ],
+   "volume_cm3": 11.82,
+   "unsupported_mm2": 78.2,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "C21_i1",
+   "title": "i1 (60)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "saros",
+   "note": "",
+   "size": [
+    61.6,
+    61.6,
+    4.0
+   ],
+   "volume_cm3": 10.84,
+   "unsupported_mm2": 78.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "R01_moon_arbor",
+   "title": "Moon arbor (axis b)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 6,
+   "group": "moon",
+   "note": "Print flat, or cut from 6 mm square brass and turn the corners to 7.4 mm.",
+   "size": [
+    160.5,
+    6.0,
+    6.0
+   ],
+   "volume_cm3": 5.58,
+   "unsupported_mm2": 58.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "R02_e_arbor",
+   "title": "Inner arbor of axis e",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 6,
+   "group": "moon",
+   "note": "Print flat, or cut from 6 mm square brass and turn the corners to 7.4 mm.",
+   "size": [
+    54.3,
+    6.0,
+    6.0
+   ],
+   "volume_cm3": 1.89,
+   "unsupported_mm2": 19.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "R03_metonic_arbor",
+   "title": "Metonic arbor",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 6,
+   "group": "metonic",
+   "note": "Print flat, or cut from 6 mm square brass and turn the corners to 7.4 mm.",
+   "size": [
+    43.5,
+    6.0,
+    6.0
+   ],
+   "volume_cm3": 1.51,
+   "unsupported_mm2": 15.8,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "R04_games_arbor",
+   "title": "Games arbor",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 6,
+   "group": "metonic",
+   "note": "Print flat, or cut from 6 mm square brass and turn the corners to 7.4 mm.",
+   "size": [
+    28.6,
+    6.0,
+    6.0
+   ],
+   "volume_cm3": 0.99,
+   "unsupported_mm2": 10.4,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "R05_callippic_arbor",
+   "title": "Callippic arbor",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 6,
+   "group": "metonic",
+   "note": "Print flat, or cut from 6 mm square brass and turn the corners to 7.4 mm.",
+   "size": [
+    23.6,
+    6.0,
+    6.0
+   ],
+   "volume_cm3": 0.82,
+   "unsupported_mm2": 8.6,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "R06_saros_arbor",
+   "title": "Saros arbor",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 6,
+   "group": "saros",
+   "note": "Print flat, or cut from 6 mm square brass and turn the corners to 7.4 mm.",
+   "size": [
+    28.5,
+    6.0,
+    6.0
+   ],
+   "volume_cm3": 0.99,
+   "unsupported_mm2": 10.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "R07_exeligmos_arbor",
+   "title": "Exeligmos arbor",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 6,
+   "group": "saros",
+   "note": "Print flat, or cut from 6 mm square brass and turn the corners to 7.4 mm.",
+   "size": [
+    13.6,
+    6.0,
+    6.0
+   ],
+   "volume_cm3": 0.47,
+   "unsupported_mm2": 4.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P01_mean_sun_bar",
+   "title": "Mean-Sun bar and tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "sun",
+   "note": "",
+   "size": [
+    54.8,
+    38.3,
+    103.4
+   ],
+   "volume_cm3": 5.63,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P02_nod64",
+   "title": "Node train 64 with tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    65.4,
+    65.4,
+    12.4
+   ],
+   "volume_cm3": 12.18,
+   "unsupported_mm2": 81.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P03_nod62",
+   "title": "Node train 62",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    64.0,
+    64.0,
+    3.6
+   ],
+   "volume_cm3": 10.24,
+   "unsupported_mm2": 80.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P04_nod48_dragon",
+   "title": "Node output 48 with tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    49.5,
+    49.5,
+    95.5
+   ],
+   "volume_cm3": 10.13,
+   "unsupported_mm2": 62.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P05_mer89",
+   "title": "Mercury 89 with tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    90.9,
+    91.0,
+    34.4
+   ],
+   "volume_cm3": 17.39,
+   "unsupported_mm2": 200.4,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P06_mer72",
+   "title": "Mercury 72",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    74.0,
+    74.0,
+    3.6
+   ],
+   "volume_cm3": 8.72,
+   "unsupported_mm2": 158.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P07_ven44",
+   "title": "Venus 44 with tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    46.0,
+    46.0,
+    34.4
+   ],
+   "volume_cm3": 9.57,
+   "unsupported_mm2": 58.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P08_ven34",
+   "title": "Venus 34",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    36.0,
+    35.9,
+    3.6
+   ],
+   "volume_cm3": 2.71,
+   "unsupported_mm2": 43.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P09_mer40",
+   "title": "Mercury idler 40",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    41.9,
+    41.9,
+    3.6
+   ],
+   "volume_cm3": 4.2,
+   "unsupported_mm2": 53.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P10_ven26",
+   "title": "Venus idler 26",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    28.0,
+    27.9,
+    3.6
+   ],
+   "volume_cm3": 1.62,
+   "unsupported_mm2": 36.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P11_mer20_crank",
+   "title": "Mercury epicycle 20 with crank disc",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    59.5,
+    59.5,
+    8.0
+   ],
+   "volume_cm3": 8.9,
+   "unsupported_mm2": 63.6,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P12_ven63_disc",
+   "title": "Venus epicycle 63 with disc (Fragment D)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    84.3,
+    84.3,
+    8.0
+   ],
+   "volume_cm3": 33.3,
+   "unsupported_mm2": 63.6,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P13_mercury_follower",
+   "title": "Mercury slotted follower and tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    107.7,
+    23.3,
+    87.8
+   ],
+   "volume_cm3": 9.14,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P14_venus_follower",
+   "title": "Venus slotted follower and tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    108.6,
+    26.3,
+    80.8
+   ],
+   "volume_cm3": 9.99,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P15_sun_follower",
+   "title": "True Sun slotted follower and tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    93.1,
+    29.3,
+    58.2
+   ],
+   "volume_cm3": 7.9,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "P16_strap",
+   "title": "The Strap",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 5,
+   "group": "planets",
+   "note": "Rectangular plate on the four short pillars; carries the final Mercury and Venus gears.",
+   "size": [
+    211.6,
+    121.2,
+    6.0
+   ],
+   "volume_cm3": 66.29,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q01_circular_plate",
+   "title": "Circular Plate with date tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 5,
+   "group": "planets",
+   "note": "Hung on the four long pillars; turns once a year.",
+   "size": [
+    224.0,
+    224.0,
+    17.0
+   ],
+   "volume_cm3": 170.42,
+   "unsupported_mm2": 250.6,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q02_saturn_eccentric",
+   "title": "Saturn eccentric journal",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "The key fits one way into the Circular Plate and sets the eccentricity.",
+   "size": [
+    12.5,
+    12.9,
+    7.8
+   ],
+   "volume_cm3": 0.62,
+   "unsupported_mm2": 1.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q03_jupiter_eccentric",
+   "title": "Jupiter eccentric tower",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "The key fits one way into the Circular Plate and sets the eccentricity.",
+   "size": [
+    17.2,
+    17.2,
+    16.5
+   ],
+   "volume_cm3": 1.92,
+   "unsupported_mm2": 1.1,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q04_mars_eccentric",
+   "title": "Mars eccentric tower",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "The key fits one way into the Circular Plate and sets the eccentricity.",
+   "size": [
+    35.8,
+    35.8,
+    25.4
+   ],
+   "volume_cm3": 10.6,
+   "unsupported_mm2": 1.6,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q05_x52",
+   "title": "Shared 52 (Sun, Saturn)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    53.9,
+    53.9,
+    13.8
+   ],
+   "volume_cm3": 8.62,
+   "unsupported_mm2": 69.4,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q06_sat61",
+   "title": "Saturn 61",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    57.6,
+    57.6,
+    3.6
+   ],
+   "volume_cm3": 8.36,
+   "unsupported_mm2": 71.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q07_y64",
+   "title": "Shared 64 (Mars, Jupiter)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    65.9,
+    65.9,
+    31.4
+   ],
+   "volume_cm3": 14.04,
+   "unsupported_mm2": 83.1,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q08_jup45",
+   "title": "Jupiter 45",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    44.7,
+    44.7,
+    12.5
+   ],
+   "volume_cm3": 5.47,
+   "unsupported_mm2": 55.7,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q09_mar38",
+   "title": "Mars 38",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    37.7,
+    37.6,
+    8.6
+   ],
+   "volume_cm3": 3.62,
+   "unsupported_mm2": 46.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q10_sun56",
+   "title": "True Sun 56 with long arbor",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "The offset pin gives the Sun its unequal seasons.",
+   "size": [
+    57.9,
+    57.9,
+    35.8
+   ],
+   "volume_cm3": 12.91,
+   "unsupported_mm2": 73.2,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q11_sat40",
+   "title": "Saturn idler 40",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    38.4,
+    38.4,
+    3.6
+   ],
+   "volume_cm3": 3.48,
+   "unsupported_mm2": 49.5,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q12_jup40",
+   "title": "Jupiter idler 40",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    39.9,
+    39.9,
+    3.6
+   ],
+   "volume_cm3": 3.78,
+   "unsupported_mm2": 51.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q13_mar40",
+   "title": "Mars idler 40",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    39.6,
+    39.6,
+    3.6
+   ],
+   "volume_cm3": 3.71,
+   "unsupported_mm2": 50.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q14_jup40_spacer",
+   "title": "Spacer for Jupiter idler",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    9.2,
+    9.2,
+    9.1
+   ],
+   "volume_cm3": 0.41,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q15_mar40_spacer",
+   "title": "Spacer for Mars idler",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    9.2,
+    9.2,
+    17.9
+   ],
+   "volume_cm3": 0.81,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q16_sat68_pin",
+   "title": "Saturn pin gear 68",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    64.0,
+    64.0,
+    3.6
+   ],
+   "volume_cm3": 10.31,
+   "unsupported_mm2": 80.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q17_sat86a_slot",
+   "title": "Saturn slot gear 86",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    75.6,
+    75.6,
+    3.6
+   ],
+   "volume_cm3": 14.98,
+   "unsupported_mm2": 157.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q18_sat86b_output",
+   "title": "Saturn output gear 86 with tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    75.6,
+    75.6,
+    28.4
+   ],
+   "volume_cm3": 12.3,
+   "unsupported_mm2": 156.1,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q19_jup43_pin",
+   "title": "Jupiter pin gear 43",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    42.8,
+    42.8,
+    3.6
+   ],
+   "volume_cm3": 4.08,
+   "unsupported_mm2": 54.5,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q20_jup65a_slot",
+   "title": "Jupiter slot gear 65",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    66.9,
+    67.0,
+    3.6
+   ],
+   "volume_cm3": 11.46,
+   "unsupported_mm2": 146.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q21_jup65b_output",
+   "title": "Jupiter output gear 65 with tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    66.9,
+    66.9,
+    39.8
+   ],
+   "volume_cm3": 13.58,
+   "unsupported_mm2": 84.4,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q22_mar71_pin",
+   "title": "Mars pin gear 71",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    68.9,
+    68.8,
+    3.6
+   ],
+   "volume_cm3": 9.58,
+   "unsupported_mm2": 86.8,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q23_mar80a_slot",
+   "title": "Mars slot gear 80",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    73.8,
+    73.8,
+    3.6
+   ],
+   "volume_cm3": 14.01,
+   "unsupported_mm2": 127.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "Q24_mar80b_output",
+   "title": "Mars output gear 80 with tube",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "planets",
+   "note": "",
+   "size": [
+    73.7,
+    73.7,
+    51.2
+   ],
+   "volume_cm3": 14.36,
+   "unsupported_mm2": 150.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D01_ring_date",
+   "title": "Date ring",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "Friction fit on its tube: rotate by hand to set the epoch.",
+   "size": [
+    168.0,
+    176.1,
+    3.4
+   ],
+   "volume_cm3": 8.34,
+   "unsupported_mm2": 93.9,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D02_ring_saturn",
+   "title": "Saturn ring",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "Friction fit on its tube: rotate by hand to set the epoch.",
+   "size": [
+    158.0,
+    158.0,
+    3.0
+   ],
+   "volume_cm3": 11.55,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D03_ring_jupiter",
+   "title": "Jupiter ring",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "Friction fit on its tube: rotate by hand to set the epoch.",
+   "size": [
+    139.0,
+    139.0,
+    3.0
+   ],
+   "volume_cm3": 10.04,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D04_ring_mars",
+   "title": "Mars ring",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "Friction fit on its tube: rotate by hand to set the epoch.",
+   "size": [
+    120.0,
+    120.0,
+    3.0
+   ],
+   "volume_cm3": 8.52,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D05_ring_sun",
+   "title": "Sun ring",
+   "qty": 1,
+   "material": "PETG",
+   "color": "gold",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "Friction fit on its tube: rotate by hand to set the epoch.",
+   "size": [
+    101.0,
+    101.0,
+    3.0
+   ],
+   "volume_cm3": 7.0,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D06_ring_venus",
+   "title": "Venus ring",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "Friction fit on its tube: rotate by hand to set the epoch.",
+   "size": [
+    82.0,
+    82.0,
+    3.0
+   ],
+   "volume_cm3": 5.48,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D07_ring_mercury",
+   "title": "Mercury ring",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "Friction fit on its tube: rotate by hand to set the epoch.",
+   "size": [
+    63.0,
+    63.0,
+    3.0
+   ],
+   "volume_cm3": 3.96,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D08_dragon_hand",
+   "title": "Dragon Hand (lunar nodes)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    166.0,
+    21.0,
+    2.0
+   ],
+   "volume_cm3": 1.52,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D09_b0",
+   "title": "b0 (20): mean Sun input to the phase ball",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    17.6,
+    17.6,
+    3.0
+   ],
+   "volume_cm3": 0.32,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D10_moon_cap",
+   "title": "Moon cap and pointer",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "Print face down. The ball shows through the round window.",
+   "size": [
+    98.2,
+    114.6,
+    12.2
+   ],
+   "volume_cm3": 14.12,
+   "unsupported_mm2": 288.3,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D16_moon_hub",
+   "title": "Moon hub",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "display",
+   "note": "Glue its flange under the cap; the square socket grips the Moon arbor.",
+   "size": [
+    41.0,
+    41.0,
+    16.6
+   ],
+   "volume_cm3": 6.12,
+   "unsupported_mm2": 238.5,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D11_phase_crown",
+   "title": "Phase crown (20)",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze",
+   "infill": 100,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    18.8,
+    18.8,
+    5.4
+   ],
+   "volume_cm3": 1.07,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D12_ball_white",
+   "title": "Moon ball, light half",
+   "qty": 1,
+   "material": "PETG",
+   "color": "white",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    13.7,
+    14.0,
+    7.0
+   ],
+   "volume_cm3": 0.66,
+   "unsupported_mm2": 32.5,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D13_ball_black",
+   "title": "Moon ball, dark half",
+   "qty": 1,
+   "material": "PETG",
+   "color": "black",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    13.7,
+    14.0,
+    7.0
+   ],
+   "volume_cm3": 0.66,
+   "unsupported_mm2": 32.5,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D14_front_dial",
+   "title": "Front dial: Zodiac plate",
+   "qty": 1,
+   "material": "PETG",
+   "color": "bronze_d",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "360 divisions, twelve signs. Print face up.",
+   "size": [
+    232.0,
+    228.0,
+    2.6
+   ],
+   "volume_cm3": 64.54,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "D15_calendar_ring",
+   "title": "Egyptian calendar ring",
+   "qty": 1,
+   "material": "PETG",
+   "color": "silver",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "Sits loose in its groove. Move back one day every four years.",
+   "size": [
+    220.0,
+    220.0,
+    1.5
+   ],
+   "volume_cm3": 11.5,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "E01_metonic_pointer",
+   "title": "Metonic pointer",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    64.1,
+    99.6,
+    2.4
+   ],
+   "volume_cm3": 1.37,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "E02_saros_pointer",
+   "title": "Saros pointer",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    12.8,
+    113.4,
+    2.4
+   ],
+   "volume_cm3": 1.37,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "E03_games_pointer",
+   "title": "Games pointer",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    12.8,
+    15.1,
+    2.4
+   ],
+   "volume_cm3": 0.24,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "E04_callippic_pointer",
+   "title": "Callippic pointer",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    12.8,
+    17.4,
+    2.4
+   ],
+   "volume_cm3": 0.25,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "E05_exeligmos_pointer",
+   "title": "Exeligmos pointer",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 40,
+   "walls": 4,
+   "group": "display",
+   "note": "",
+   "size": [
+    12.8,
+    24.9,
+    2.4
+   ],
+   "volume_cm3": 0.31,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "E06_spiral_slider",
+   "title": "Spiral follower (rides the groove)",
+   "qty": 2,
+   "material": "PETG",
+   "color": "gold",
+   "infill": 100,
+   "walls": 4,
+   "group": "display",
+   "note": "Slides along the slot of a long pointer. Pass the stem through from the plate side. Glue a 1.5 mm brass nail through it to ride in the spiral.",
+   "size": [
+    5.2,
+    5.2,
+    4.5
+   ],
+   "volume_cm3": 0.03,
+   "unsupported_mm2": 14.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "E08_slider_cap",
+   "title": "Cap for the spiral follower",
+   "qty": 2,
+   "material": "PETG",
+   "color": "gold",
+   "infill": 100,
+   "walls": 4,
+   "group": "display",
+   "note": "Glue on the stem after passing it through the pointer slot.",
+   "size": [
+    6.8,
+    6.8,
+    1.4
+   ],
+   "volume_cm3": 0.04,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "E07_flush_collar",
+   "title": "Flush collar for 5 mm rods",
+   "qty": 13,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 4,
+   "group": "hardware",
+   "note": "Press on the rod end, flush in its recess. A drop of CA glue locks it.",
+   "size": [
+    9.8,
+    9.8,
+    1.7
+   ],
+   "volume_cm3": 0.09,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  },
+  {
+   "name": "E09_small_collar",
+   "title": "Small collar, Mars slot gear only",
+   "qty": 1,
+   "material": "PETG",
+   "color": "steel",
+   "infill": 100,
+   "walls": 4,
+   "group": "hardware",
+   "note": "Same job as E07, but narrow enough to stay clear of the Mars slot. Goes on the rod in the rear of Q23.",
+   "size": [
+    8.0,
+    8.0,
+    1.4
+   ],
+   "volume_cm3": 0.04,
+   "unsupported_mm2": 0.0,
+   "watertight": true,
+   "fits": true
+  }
+ ],
+ "plates": [
+  {
+   "plate": 1,
+   "colour": "frame",
+   "parts": [
+    "F01_main_plate"
+   ]
+  },
+  {
+   "plate": 2,
+   "colour": "frame",
+   "parts": [
+    "F05_front_subplate_gear56"
+   ]
+  },
+  {
+   "plate": 3,
+   "colour": "frame",
+   "parts": [
+    "D14_front_dial"
+   ]
+  },
+  {
+   "plate": 4,
+   "colour": "frame",
+   "parts": [
+    "Q01_circular_plate"
+   ]
+  },
+  {
+   "plate": 5,
+   "colour": "frame",
+   "parts": [
+    "F06_back_plate_upper",
+    "B03_long_pillar",
+    "B03_long_pillar",
+    "B03_long_pillar",
+    "B03_long_pillar",
+    "B04_short_pillar",
+    "B04_short_pillar",
+    "B04_short_pillar",
+    "B04_short_pillar"
+   ]
+  },
+  {
+   "plate": 6,
+   "colour": "frame",
+   "parts": [
+    "F07_back_plate_lower"
+   ]
+  },
+  {
+   "plate": 7,
+   "colour": "frame",
+   "parts": [
+    "P16_strap",
+    "B05_fixed_51_49",
+    "A03_crank_bracket",
+    "F08_back_splice",
+    "F03_front_column",
+    "F03_front_column",
+    "F03_front_column",
+    "F03_front_column",
+    "F04_rear_column",
+    "F04_rear_column",
+    "F04_rear_column",
+    "F04_rear_column"
+   ]
+  },
+  {
+   "plate": 8,
+   "colour": "frame",
+   "parts": [
+    "F02_bridge_spindle"
+   ]
+  },
+  {
+   "plate": 9,
+   "colour": "bronze",
+   "parts": [
+    "B01_b1_main_drive_wheel"
+   ]
+  },
+  {
+   "plate": 10,
+   "colour": "bronze",
+   "parts": [
+    "C05_e3_e4_table"
+   ]
+  },
+  {
+   "plate": 11,
+   "colour": "bronze",
+   "parts": [
+    "D01_ring_date",
+    "P11_mer20_crank",
+    "C07_k1",
+    "C04_e5",
+    "C01_c1_c2",
+    "P04_nod48_dragon",
+    "E08_slider_cap"
+   ]
+  },
+  {
+   "plate": 12,
+   "colour": "bronze",
+   "parts": [
+    "D02_ring_saturn",
+    "Q22_mar71_pin",
+    "Q20_jup65a_slot",
+    "Q21_jup65b_output",
+    "B02_b2_wheel",
+    "D11_phase_crown"
+   ]
+  },
+  {
+   "plate": 13,
+   "colour": "bronze",
+   "parts": [
+    "D03_ring_jupiter",
+    "P12_ven63_disc",
+    "D06_ring_venus",
+    "Q18_sat86b_output",
+    "Q07_y64"
+   ]
+  },
+  {
+   "plate": 14,
+   "colour": "bronze",
+   "parts": [
+    "C02_d1_d2",
+    "D10_moon_cap",
+    "C13_m1_m2_m3",
+    "P05_mer89",
+    "P08_ven34"
+   ]
+  },
+  {
+   "plate": 15,
+   "colour": "bronze",
+   "parts": [
+    "D04_ring_mars",
+    "D05_ring_sun",
+    "Q17_sat86a_slot",
+    "P06_mer72",
+    "Q23_mar80a_slot",
+    "P15_sun_follower",
+    "P10_ven26",
+    "D09_b0",
+    "E08_slider_cap",
+    "E06_spiral_slider",
+    "E06_spiral_slider"
+   ]
+  },
+  {
+   "plate": 16,
+   "colour": "bronze",
+   "parts": [
+    "Q24_mar80b_output",
+    "P02_nod64",
+    "Q16_sat68_pin",
+    "P03_nod62",
+    "D07_ring_mercury",
+    "C20_h1_h2",
+    "C17_o1",
+    "C15_p1_p2",
+    "C21_i1",
+    "C10_e1"
+   ]
+  },
+  {
+   "plate": 17,
+   "colour": "bronze",
+   "parts": [
+    "C16_q1",
+    "C14_n1_n2_n3",
+    "Q10_sun56",
+    "Q06_sat61",
+    "C19_g1_g2",
+    "C12_l1_l2",
+    "C18_f1_f2",
+    "C09_e6",
+    "C08_k2",
+    "Q05_x52",
+    "P07_ven44",
+    "Q08_jup45",
+    "Q19_jup43_pin",
+    "P09_mer40",
+    "D16_moon_hub",
+    "Q12_jup40",
+    "Q13_mar40"
+   ]
+  },
+  {
+   "plate": 18,
+   "colour": "bronze",
+   "parts": [
+    "A01_crown_gear_a1",
+    "Q11_sat40",
+    "P01_mean_sun_bar",
+    "Q09_mar38",
+    "C03_e2_tube",
+    "C11_b3",
+    "P14_venus_follower",
+    "P13_mercury_follower"
+   ]
+  },
+  {
+   "plate": 19,
+   "colour": "steel",
+   "parts": [
+    "D15_calendar_ring",
+    "F09_glide_pad",
+    "F09_glide_pad",
+    "F09_glide_pad",
+    "F09_glide_pad",
+    "E09_small_collar",
+    "A02_crank_shaft",
+    "R02_e_arbor",
+    "R03_metonic_arbor",
+    "R04_games_arbor"
+   ]
+  },
+  {
+   "plate": 20,
+   "colour": "steel",
+   "parts": [
+    "E02_saros_pointer",
+    "E01_metonic_pointer",
+    "Q04_mars_eccentric",
+    "E05_exeligmos_pointer",
+    "D08_dragon_hand",
+    "A04_crank_handle",
+    "E04_callippic_pointer",
+    "Q03_jupiter_eccentric",
+    "E03_games_pointer",
+    "D12_ball_white",
+    "D13_ball_black",
+    "Q02_saturn_eccentric",
+    "C06_k_eccentric",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "E07_flush_collar",
+    "Q14_jup40_spacer",
+    "Q15_mar40_spacer",
+    "R01_moon_arbor",
+    "R05_callippic_arbor",
+    "R06_saros_arbor",
+    "R07_exeligmos_arbor"
+   ]
+  }
+ ],
+ "hardware": [
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 40.0
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 22.4
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 40.0
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "case",
+   "length": 14.8
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "case",
+   "length": 24.8
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "e34",
+   "length": 18.6
+  },
+  {
+   "kind": "pin 3 mm",
+   "on": "k1",
+   "length": 8.6
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "case",
+   "length": 14.8
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "case",
+   "length": 65.5
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "case",
+   "length": 34.3
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "case",
+   "length": 39.3
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "case",
+   "length": 14.3
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 10.2
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 14.6
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 10.2
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 14.6
+  },
+  {
+   "kind": "pin 3 mm",
+   "on": "mer5",
+   "length": 12.1
+  },
+  {
+   "kind": "pin 3 mm",
+   "on": "ven5",
+   "length": 7.7
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 13.6
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 22.4
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 31.2
+  },
+  {
+   "kind": "pin 3 mm",
+   "on": "sun3",
+   "length": 14.0
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 9.2
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 18.0
+  },
+  {
+   "kind": "rod 5 mm",
+   "on": "b1",
+   "length": 26.8
+  },
+  {
+   "kind": "pin 3 mm",
+   "on": "sat5",
+   "length": 7.7
+  },
+  {
+   "kind": "pin 3 mm",
+   "on": "jup5",
+   "length": 7.7
+  },
+  {
+   "kind": "pin 3 mm",
+   "on": "mar5",
+   "length": 7.7
+  },
+  {
+   "kind": "pin 3 mm",
+   "on": "phase",
+   "length": 29.2
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "antikythera-mechanism",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Antikythera mechanism: simulator, film and printable kit from one gear list",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/verify.mjs",
+    "build": "node tools/bundle.mjs",
+    "test:app": "node tools/apptest.mjs /tmp/antikythera-app",
+    "film": "node tools/score.mjs && node tools/render.mjs --w 1920 --h 1080 --n 56 --crf 18 --out cinematic/video.mp4 && ffmpeg -y -i cinematic/video.mp4 -i cinematic/score.wav -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart cinematic/antikythera.mp4",
+    "social": "node tools/score.mjs cinematic/score_social.wav social && node tools/render.mjs --w 1620 --h 1296 --n 56 --crf 15 --cut social --out cinematic/video_social.mp4 && ffmpeg -y -i cinematic/video_social.mp4 -i cinematic/score_social.wav -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart cinematic/antikythera_social.mp4",
+    "site": "npm run build && node tools/site.mjs",
+    "research": "node research/earth_spin.mjs && node research/spare_part.mjs && node research/repeat.mjs && node research/figure.mjs",
+    "cad": "node tools/dump_poses.mjs 160 && cd cad && ../.venv/bin/python export.py && ../.venv/bin/python step.py && ../.venv/bin/python bom.py && zip -qr -j out/step_parts.zip out/step",
+    "cad:check": "cd cad && ../.venv/bin/python check.py mutation && ../.venv/bin/python check.py $(seq 0 159) && ../.venv/bin/python assembly.py && ../.venv/bin/python stress.py",
+    "cad:pictures": "cd cad && ../.venv/bin/python assembly.py scene && cd .. && node tools/cadshots.mjs"
+  },
+  "devDependencies": {
+    "astronomy-engine": "^2.1.19",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.188.0"
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Antikythera Mechanism</title><meta name="claude:search" content="Interactive simulation of the Antikythera mechanism: 69 gears with historical tooth counts, planets, Moon phase, eclipse prediction and ancient Greek calendars, turned by one crank.">
+<style>
+:root{--ink:#efe3cd;--dim:#b3a58d;--line:#ffffff1f;--gold:#e9bd74;--bg:#0b0a0a;--panel:#100e0de0;font:15px/1.45 Optima,Candara,"Gill Sans","Gill Sans MT",ui-sans-serif,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}h1,h2,p{margin:0;font-weight:400}
+#view{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#view:active{cursor:grabbing}
+header{position:fixed;left:24px;top:20px;pointer-events:none}h1{font-size:20px;letter-spacing:.02em}#when{font-size:34px;line-height:1.15;color:var(--gold);font-variant-numeric:tabular-nums;margin-top:4px}#sub{color:var(--dim)}
+aside{position:fixed;right:0;top:0;bottom:0;width:344px;padding:20px 22px 24px;background:var(--panel);border-left:1px solid var(--line);overflow:auto;transition:transform .3s}
+body.wide aside{transform:translateX(100%)}
+h2{font-size:15px;color:var(--gold);margin:22px 0 6px}h2:first-child{margin-top:0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:4px 0 4px 8px;border-bottom:1px solid var(--line);text-align:right;font-weight:400;white-space:nowrap}th{color:var(--dim);font-size:13px}td:first-child,th:first-child{text-align:left;padding-left:0}td.e{color:var(--dim);width:54px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 14px}dt{color:var(--dim)}dd{margin:0;text-align:right}
+.note{color:var(--dim);font-size:13.5px;margin-top:8px}
+button,select,input{font:inherit;color:inherit;background:#ffffff0d;border:1px solid var(--line);border-radius:4px;padding:6px 11px;min-height:34px}button{cursor:pointer}button:hover{background:#ffffff1c}button[aria-pressed=true]{background:var(--gold);color:#1b1206;border-color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.row>button{flex:1 1 auto}
+footer{position:fixed;left:24px;right:368px;bottom:20px;display:flex;align-items:flex-end;gap:22px;pointer-events:none}footer>*{pointer-events:auto}body.wide footer{right:24px}
+#crank{width:118px;height:118px;flex:none;touch-action:none;cursor:grab}#ctl{flex:1;max-width:640px}#ctl .row{align-items:center}#ctl .row>button{flex:none}
+input[type=range]{padding:0;min-height:24px;accent-color:var(--gold);background:none;border:0;width:100%}label.sl{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;color:var(--dim)}label.sl output{color:var(--ink);min-width:104px;text-align:right;font-variant-numeric:tabular-nums}
+.tag{position:fixed;left:0;top:0;pointer-events:none;font-size:13.5px;padding:1px 7px;border-radius:3px;background:#0b0a0ab8;white-space:nowrap;will-change:transform}
+#info{position:fixed;left:24px;top:136px;width:280px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:4px}#info[hidden]{display:none}#info b{font-weight:400;font-size:19px;color:var(--gold)}#info button{position:absolute;right:8px;top:8px;border:0;background:none}
+#toggle{position:fixed;right:356px;top:18px}body.wide #toggle{right:18px}
+#film{position:fixed;inset:0;display:none;align-items:flex-start;justify-content:flex-end;padding:18px}body.film #film{display:flex}body.film header,body.film aside,body.film footer,body.film #info,body.film #toggle,body.film .tag{display:none}
+#date{display:flex;gap:6px;margin-top:8px}#date input{width:64px}#date select{flex:1;min-width:0}option{color:#111}
+#fail{position:fixed;inset:0;display:none;place-content:center;text-align:center;padding:30px}
+@media(max-width:860px){aside{top:auto;left:0;width:auto;height:44vh;border-left:0;border-top:1px solid var(--line)}body.wide aside{transform:translateY(100%)}#view{height:56vh}body.wide #view{height:100%}footer{left:12px;right:12px;bottom:calc(44vh + 10px);gap:12px}body.wide footer{right:12px;bottom:12px}#crank{width:84px;height:84px}header{left:14px;top:12px}#when{font-size:25px}#toggle,body.wide #toggle{right:12px;top:12px}label.sl output{min-width:84px}#info{top:auto;bottom:calc(44vh + 118px);left:12px}body.wide #info{bottom:120px}#ctl .hide{display:none}}
+</style></head><body>
+<canvas id="view" aria-label="Three-dimensional model of the Antikythera mechanism. Drag to orbit, scroll to zoom, click a gear for its tooth count."></canvas>
+<header><h1>Antikythera mechanism</h1><p id="when" aria-live="off"></p><p id="sub"></p></header>
+<button id="toggle">Hide readings</button>
+<div id="info" hidden></div>
+<aside>
+<h2>Pointers on the front</h2><table><thead><tr><th>Body</th><th>Machine shows</th><th>Real sky</th><th>Off by</th></tr></thead><tbody id="lon"></tbody></table><p class="note">The machine is set once, in 205 BC. After that only its gears move the pointers. The real sky is a modern calculation.</p>
+<h2>Moon</h2><dl id="moon"></dl>
+<h2>Eclipses</h2><dl id="ecl"></dl><div class="row"><button data-ecl="lunar">Next lunar</button><button data-ecl="solar">Next solar</button></div><p class="note" id="eclnote"></p>
+<h2>Calendars</h2><dl id="cal"></dl>
+<h2>Go to a date</h2><form id="date"><input id="d" type="number" min="1" max="31" aria-label="Day" value="12"><select id="m" aria-label="Month"></select><input id="y" type="number" min="1" aria-label="Year BC" value="205"><span style="align-self:center">BC</span><button>Go</button></form>
+</aside>
+<footer><svg id="crank" viewBox="-60 -60 120 120" role="slider" tabindex="0" aria-label="Crank. One turn is 78.6 days." aria-valuenow="0"><circle r="55" fill="#100e0dcc" stroke="#ffffff2e"/><g id="cr"><path d="M-9-6 L-6-9 L36-5 A5 5 0 0 1 36 5 L-6 9 L-9 6Z" fill="#c9994f"/><rect x="-5" y="-5" width="10" height="10" fill="#3b2a18"/><circle cx="38" r="10" fill="#7a4526" stroke="#c9994f" stroke-width="1.5"/></g></svg>
+<div id="ctl"><label class="sl"><span>Speed</span><input id="speed" type="range" min="-100" max="100" value="38"><output id="spd"></output></label><label class="sl"><span>Take apart</span><input id="exp" type="range" min="0" max="100" value="0"><output id="exo"></output></label>
+<div class="row"><button id="play" aria-pressed="true">Pause</button><button data-view="front">Front</button><button data-view="back">Back</button><button data-view="gears">Gears</button><button data-view="moon">Moon</button><button id="names" class="hide" aria-pressed="true">Names</button><button id="playfilm" class="hide">Play the film</button></div></div></footer>
+<div id="film"><button id="endfilm">Back to the machine</button></div>
+<div id="fail"><p>This page needs WebGL 2, which this browser has turned off or does not support.</p></div>
+<script>/*APP*/</script></body></html>

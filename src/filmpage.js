@@ -1,0 +1,3 @@
+import { Model } from './model.js'; import { Studio } from './studio.js'; import { Film, FPS } from './film.js'; import { Social } from './social.js';
+window.init = (w, h, cut) => { const c = document.querySelector('canvas'); c.width = w; c.height = h; const s = window.S = new Studio(c, { width: w, height: h, shadow: 2048 }); const m = window.Mo = new Model(); s.scene.add(m.root); const f = window.F = new (cut === 'social' ? Social : Film)(s, m, w, h); return { duration: f.duration, frames: Math.round(f.duration * FPS), shots: f.shots.map(s => [s.name, +s.t0.toFixed(2)]) }; };
+window.frame = (t, N) => { const a = performance.now(); window.F.render(t, N); return performance.now() - a; };
